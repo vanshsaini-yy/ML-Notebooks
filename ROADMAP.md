@@ -91,8 +91,9 @@ ML-Notebooks/
 
 **Naming:**
 
-- **Notebooks and lessons:** `NN_topic_name.ipynb`, with a two-digit sequence number and underscores, for example `03_feature_discretization.ipynb`.
+- **Notebooks and lessons:** `NN_topic_name.ipynb`, with a two-digit sequence number and underscores, for example `03_discretization.ipynb`.
 - **Numbering:** starts at `01` in each folder and follows the reading order.
+- **No repetition:** a file name does not repeat words from its folder (`feature-engineering/numerical/01_scaling.ipynb`). Keep the word when it is part of a method name, as in `target_encoding` or `linear_regression`. Notebook titles keep the full name.
 - **Folders:** lowercase words joined by hyphens, without numbers.
 - **Reference files:** `README.md`, `ROADMAP.md`, guides and checklists are not numbered.
 
@@ -100,20 +101,20 @@ ML-Notebooks/
 
 | Current path | Target path |
 |---|---|
-| `data-cleaning-pipeline/feature-transformation/feature-scaling.ipynb` | `feature-engineering/numerical/01_feature_scaling.ipynb` |
-| `data-cleaning-pipeline/feature-transformation/feature-transformation.ipynb` | `feature-engineering/numerical/02_feature_transformation.ipynb` |
-| `data-cleaning-pipeline/feature-transformation/feature-encoding.ipynb` | `feature-engineering/categorical/01_feature_encoding.ipynb` |
+| `data-cleaning-pipeline/feature-transformation/feature-scaling.ipynb` | `feature-engineering/numerical/01_scaling.ipynb` |
+| `data-cleaning-pipeline/feature-transformation/feature-transformation.ipynb` | `feature-engineering/numerical/02_power_transforms.ipynb` |
+| `data-cleaning-pipeline/feature-transformation/feature-encoding.ipynb` | `feature-engineering/categorical/01_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `feature-engineering/categorical/02_target_encoding.ipynb` |
-| `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `feature-engineering/categorical/03_feature_hashing.ipynb` |
-| `data-cleaning-pipeline/missing-data/missing-values-classification.ipynb` | `data-cleaning-pipeline/missing-data/01_missing_values_classification.ipynb` |
-| `data-cleaning-pipeline/missing-data/missing-values-imputation.ipynb` | `data-cleaning-pipeline/missing-data/02_missing_values_imputation.ipynb` |
-| `data-cleaning-pipeline/outlier-handling/univariate-outlier-detection.ipynb` | `data-cleaning-pipeline/outlier-handling/01_univariate_outlier_detection.ipynb` |
-| `data-cleaning-pipeline/outlier-handling/multivariate-outlier-detection.ipynb` | `data-cleaning-pipeline/outlier-handling/02_multivariate_outlier_detection.ipynb` |
-| `data-visualization/iris-dataset.ipynb` | `data-visualization/01_iris_dataset.ipynb` |
-| `data-visualization/titanic-dataset.ipynb` | `data-visualization/02_titanic_dataset.ipynb` |
+| `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `feature-engineering/categorical/03_hashing.ipynb` |
+| `data-cleaning-pipeline/missing-data/missing-values-classification.ipynb` | `data-cleaning-pipeline/missing-data/01_mechanisms.ipynb` |
+| `data-cleaning-pipeline/missing-data/missing-values-imputation.ipynb` | `data-cleaning-pipeline/missing-data/02_imputation.ipynb` |
+| `data-cleaning-pipeline/outlier-handling/univariate-outlier-detection.ipynb` | `data-cleaning-pipeline/outlier-handling/01_univariate_detection.ipynb` |
+| `data-cleaning-pipeline/outlier-handling/multivariate-outlier-detection.ipynb` | `data-cleaning-pipeline/outlier-handling/02_multivariate_detection.ipynb` |
+| `data-visualization/iris-dataset.ipynb` | `data-visualization/01_iris.ipynb` |
+| `data-visualization/titanic-dataset.ipynb` | `data-visualization/02_titanic.ipynb` |
 | `data-visualization/general_guidlines.md` | `data-visualization/general_guidelines.md` |
 
-Already in place: `feature-engineering/numerical/03_feature_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
+Already ported: `feature-engineering/numerical/03_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
 
 ---
 
@@ -206,7 +207,7 @@ Folder: `foundations/`
 
 ### Data quality (`data-cleaning-pipeline/data-quality/`)
 
-- [ ] **`01_data_types_and_validation.ipynb`**: type parsing, range and schema checks, unit mismatches.
+- [ ] **`01_types_and_validation.ipynb`**: type parsing, range and schema checks, unit mismatches.
 - [ ] **`02_duplicates_and_consistency.ipynb`**: exact and fuzzy duplicates, entity resolution, category cleanup.
 - [ ] **`03_label_noise.ipynb`**: effect of wrong labels, confident learning.
 
@@ -218,18 +219,18 @@ Folder: `foundations/`
 ### Outliers (`data-cleaning-pipeline/outlier-handling/`)
 
 - [ ] Extend multivariate outliers with your listed methods: k-NN distance, LOF, DBSCAN, One-Class SVM, Isolation Forest, PCA reconstruction error.
-- [ ] **`03_outlier_treatment.ipynb`**: remove, cap, transform, or use robust losses; outlier vs novelty detection.
+- [ ] **`03_treatment.ipynb`**: remove, cap, transform, or use robust losses; outlier vs novelty detection.
 
 ### Feature engineering (`feature-engineering/`)
 
 Existing scaling, transformation and discretization notebooks belong in `numerical/`; encoding, target encoding and hashing belong in `categorical/`.
 
 - [ ] **`numerical/04_scaling_impact.ipynb`**: which models care about scaling and why.
-- [ ] **`construction/01_feature_construction.ipynb`**: interactions, polynomials, ratios, aggregations, cyclical encoding.
-- [ ] **`construction/02_datetime_features.ipynb`**: calendar parts, lags, windows, time since event.
-- [ ] **`construction/03_text_features_basic.ipynb`**: tokenization, bag of words, TF-IDF, n-grams (pairs with hashing).
-- [ ] **`selection/01_feature_selection.ipynb`**: filter, wrapper and embedded methods, mutual information, permutation importance, stability.
-- [ ] **`pipelines/01_pipelines.ipynb`**: `Pipeline`, `ColumnTransformer`, custom transformers, unseen categories.
+- [ ] **`construction/01_interactions_and_aggregations.ipynb`**: interactions, polynomials, ratios, aggregations, cyclical encoding.
+- [ ] **`construction/02_datetime.ipynb`**: calendar parts, lags, windows, time since event.
+- [ ] **`construction/03_text_basics.ipynb`**: tokenization, bag of words, TF-IDF, n-grams (pairs with hashing).
+- [ ] **`selection/01_selection_methods.ipynb`**: filter, wrapper and embedded methods, mutual information, permutation importance, stability.
+- [ ] **`pipelines/01_sklearn_pipelines.ipynb`**: `Pipeline`, `ColumnTransformer`, custom transformers, unseen categories.
 
 ---
 
@@ -340,8 +341,8 @@ Folder: `deep-learning/foundations/`
 - [ ] **`01_mlp_from_scratch.ipynb`**: forward pass and backpropagation in NumPy.
 - [ ] **`02_pytorch_basics.ipynb`**: tensors, autograd, modules, data loaders, training loop.
 - [ ] **`03_activations_and_initialization.ipynb`**: vanishing and exploding gradients, Xavier, He.
-- [ ] **`04_deep_optimizers.ipynb`**: SGD, AdamW, schedules, gradient clipping.
-- [ ] **`05_deep_regularization.ipynb`**: weight decay, dropout, early stopping, augmentation.
+- [ ] **`04_optimizers.ipynb`**: SGD, AdamW, schedules, gradient clipping.
+- [ ] **`05_regularization.ipynb`**: weight decay, dropout, early stopping, augmentation.
 - [ ] **`06_normalization.ipynb`**: batch, layer and group normalization.
 - [ ] **`07_debugging_training.ipynb`**: overfit one batch, loss curves, gradient statistics.
 
@@ -400,7 +401,7 @@ Folders: `probabilistic/`, `reinforcement-learning/`
 Folder: `ml-engineering/`
 
 - [ ] **`01_project_structure.md`**: moving notebook code into modules, configuration.
-- [ ] **`02_testing_ml_code.ipynb`**: data tests, unit tests, behavioral tests.
+- [ ] **`02_testing_code.ipynb`**: data tests, unit tests, behavioral tests.
 - [ ] **`03_experiment_tracking.ipynb`**: parameters, metrics, artifacts (MLflow).
 - [ ] **`04_data_and_model_versioning.md`**: DVC, model registry.
 - [ ] **`05_model_serving.ipynb`**: serialization safety, batch and online inference, API, container.
@@ -434,7 +435,7 @@ Folder: `projects/`. Each needs a problem statement, baseline, evaluation plan, 
    2. `evaluation/02_data_leakage.ipynb`
    3. `evaluation/05_classification_metrics.ipynb`
    4. `evaluation/03_cross_validation.ipynb`
-   5. `feature-engineering/pipelines/01_pipelines.ipynb`
+   5. `feature-engineering/pipelines/01_sklearn_pipelines.ipynb`
 3. **Core:** rest of Phases 2 and 3, then Phases 4 to 7. Study Phase 1 topics alongside, just before they are needed.
 4. **Applied:** Phases 8 and 9, with two capstones.
 5. **Deep learning:** Phases 10 to 12 in order.
