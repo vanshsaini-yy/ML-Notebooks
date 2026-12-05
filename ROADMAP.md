@@ -101,7 +101,6 @@ ML-Notebooks/
 
 | Current path | Target path |
 |---|---|
-| `data-cleaning-pipeline/feature-transformation/feature-scaling.ipynb` | `feature-engineering/numerical/01_scaling.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/feature-transformation.ipynb` | `feature-engineering/numerical/02_power_transforms.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/feature-encoding.ipynb` | `feature-engineering/categorical/01_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `feature-engineering/categorical/02_target_encoding.ipynb` |
@@ -114,7 +113,7 @@ ML-Notebooks/
 | `data-visualization/titanic-dataset.ipynb` | `data-visualization/02_titanic.ipynb` |
 | `data-visualization/general_guidlines.md` | `data-visualization/general_guidelines.md` |
 
-Already ported: `feature-engineering/numerical/03_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
+Already ported: `feature-engineering/numerical/01_scaling.ipynb`, `feature-engineering/numerical/03_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
 
 ---
 
@@ -225,7 +224,8 @@ Folder: `foundations/`
 
 Existing scaling, transformation and discretization notebooks belong in `numerical/`; encoding, target encoding and hashing belong in `categorical/`.
 
-- [ ] **`numerical/04_scaling_impact.ipynb`**: which models care about scaling and why.
+- [ ] **`numerical/04_optimal_binning.ipynb`**: Weight of Evidence, Information Value, pre-binning, constrained merging with dynamic programming, monotonic trends, held-out check. *Build:* optimal binning from scratch; compare with `optbinning`.
+- [ ] **`numerical/05_scaling_impact.ipynb`**: which models care about scaling and why.
 - [ ] **`construction/01_interactions_and_aggregations.ipynb`**: interactions, polynomials, ratios, aggregations, cyclical encoding.
 - [ ] **`construction/02_datetime.ipynb`**: calendar parts, lags, windows, time since event.
 - [ ] **`construction/03_text_basics.ipynb`**: tokenization, bag of words, TF-IDF, n-grams (pairs with hashing).
