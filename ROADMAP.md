@@ -101,7 +101,6 @@ ML-Notebooks/
 
 | Current path | Target path |
 |---|---|
-| `data-cleaning-pipeline/feature-transformation/feature-transformation.ipynb` | `feature-engineering/numerical/02_power_transforms.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/feature-encoding.ipynb` | `feature-engineering/categorical/01_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `feature-engineering/categorical/02_target_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `feature-engineering/categorical/03_hashing.ipynb` |
@@ -113,7 +112,7 @@ ML-Notebooks/
 | `data-visualization/titanic-dataset.ipynb` | `data-visualization/02_titanic.ipynb` |
 | `data-visualization/general_guidlines.md` | `data-visualization/general_guidelines.md` |
 
-Already ported: `feature-engineering/numerical/01_scaling.ipynb`, `feature-engineering/numerical/03_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
+Already ported: `feature-engineering/numerical/01_scaling.ipynb`, `feature-engineering/numerical/02_power_transforms.ipynb`, `feature-engineering/numerical/03_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
 
 ---
 
@@ -174,7 +173,6 @@ Hygiene checklist:
 | Univariate outliers | Winsorization is presented as detection | Present it as treatment and use the winsorized result |
 | Univariate outliers | Extra IQR flags are called local outliers | They are mostly ordinary tail points of the normal data |
 | Multivariate outliers | Methods compared by eye | Score both against the known labels |
-| Feature transformation | Box-Cox described as working for any distribution | It needs positive data and cannot fix multimodality; show Yeo-Johnson |
 | Iris | Reads pooled sepal width correlation as negative | Within each species it is positive: add a Simpson's paradox section |
 | Titanic | Ends partway through the age analysis | Finish age, `sibsp`, `parch`, `embarked`; add sex × class and a summary |
 
