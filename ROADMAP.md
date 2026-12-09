@@ -59,59 +59,59 @@ ML-Notebooks/
 ├── README.md
 ├── ROADMAP.md
 ├── requirements.txt
-├── foundations/                 Phase 1
-├── data-visualization/          Phase 2
-├── data-cleaning-pipeline/      Phase 2: is the data correct and complete?
-│   ├── data-quality/
-│   ├── missing-data/
-│   └── outlier-handling/
-├── feature-engineering/         Phase 2: how should the data be represented?
-│   ├── numerical/
-│   ├── categorical/
-│   ├── construction/
-│   ├── selection/
-│   └── pipelines/
-├── evaluation/                  Phase 3
-├── supervised/                  Phases 4–6
-│   ├── linear/
-│   ├── classical/
-│   └── ensembles/
-├── unsupervised/                Phase 7
-├── applications/                Phase 8
-├── responsible-ml/              Phase 9
-├── deep-learning/               Phases 10–12
-│   ├── foundations/
-│   ├── architectures/
-│   └── transformers/
-├── probabilistic/               Phase 13
-├── reinforcement-learning/      Phase 13
-├── ml-engineering/              Phase 14
-└── projects/                    Capstones
+├── 01-foundations/                  Phase 1
+├── 02-data-visualization/           Phase 2
+├── 03-data-cleaning-pipeline/       Phase 2: is the data correct and complete?
+│   ├── 01-data-quality/
+│   ├── 02-missing-data/
+│   └── 03-outlier-handling/
+├── 04-feature-engineering/          Phase 2: how should the data be represented?
+│   ├── 01-numerical/
+│   ├── 02-categorical/
+│   ├── 03-construction/
+│   ├── 04-selection/
+│   └── 05-pipelines/
+├── 05-evaluation/                   Phase 3
+├── 06-supervised/                   Phases 4–6
+│   ├── 01-linear/
+│   ├── 02-classical/
+│   └── 03-ensembles/
+├── 07-unsupervised/                 Phase 7
+├── 08-applications/                 Phase 8
+├── 09-responsible-ml/               Phase 9
+├── 10-deep-learning/                Phases 10–12
+│   ├── 01-foundations/
+│   ├── 02-architectures/
+│   └── 03-transformers/
+├── 11-probabilistic/                Phase 13
+├── 12-reinforcement-learning/       Phase 13
+├── 13-ml-engineering/               Phase 14
+└── 14-projects/                     Capstones
 ```
 
 **Naming:**
 
-- **Notebooks and lessons:** `NN_topic_name.ipynb`, with a two-digit sequence number and underscores, for example `03_discretization.ipynb`.
-- **Numbering:** starts at `01` in each folder and follows the reading order.
-- **No repetition:** a file name does not repeat words from its folder (`feature-engineering/numerical/01_scaling.ipynb`). Keep the word when it is part of a method name, as in `target_encoding` or `linear_regression`. Notebook titles keep the full name.
-- **Folders:** lowercase words joined by hyphens, without numbers.
+- **Folders:** `NN-lowercase-words`: a two-digit number, then words joined by hyphens, for example `04-feature-engineering`.
+- **Notebooks and lessons:** `NN_topic_name.ipynb`: a two-digit number and underscores, for example `03_discretization.ipynb`.
+- **Numbering:** starts at `01` at each level and follows the reading order. Numbers are fixed by the layout above, so a folder keeps its number even while the folders before it do not exist yet.
+- **No repetition:** a file name does not repeat words from its folder (`04-feature-engineering/01-numerical/01_scaling.ipynb`). Keep the word when it is part of a method name, as in `target_encoding` or `linear_regression`. Notebook titles keep the full name.
 - **Reference files:** `README.md`, `ROADMAP.md`, guides and checklists are not numbered.
 
 ### Renaming the existing files
 
 | Current path | Target path |
 |---|---|
-| `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `feature-engineering/categorical/02_target_encoding.ipynb` |
-| `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `feature-engineering/categorical/03_hashing.ipynb` |
-| `data-cleaning-pipeline/missing-data/missing-values-classification.ipynb` | `data-cleaning-pipeline/missing-data/01_mechanisms.ipynb` |
-| `data-cleaning-pipeline/missing-data/missing-values-imputation.ipynb` | `data-cleaning-pipeline/missing-data/02_imputation.ipynb` |
-| `data-cleaning-pipeline/outlier-handling/univariate-outlier-detection.ipynb` | `data-cleaning-pipeline/outlier-handling/01_univariate_detection.ipynb` |
-| `data-cleaning-pipeline/outlier-handling/multivariate-outlier-detection.ipynb` | `data-cleaning-pipeline/outlier-handling/02_multivariate_detection.ipynb` |
-| `data-visualization/iris-dataset.ipynb` | `data-visualization/01_iris.ipynb` |
-| `data-visualization/titanic-dataset.ipynb` | `data-visualization/02_titanic.ipynb` |
-| `data-visualization/general_guidlines.md` | `data-visualization/general_guidelines.md` |
+| `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `04-feature-engineering/02-categorical/02_target_encoding.ipynb` |
+| `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `04-feature-engineering/02-categorical/03_hashing.ipynb` |
+| `data-cleaning-pipeline/missing-data/missing-values-classification.ipynb` | `03-data-cleaning-pipeline/02-missing-data/01_mechanisms.ipynb` |
+| `data-cleaning-pipeline/missing-data/missing-values-imputation.ipynb` | `03-data-cleaning-pipeline/02-missing-data/02_imputation.ipynb` |
+| `data-cleaning-pipeline/outlier-handling/univariate-outlier-detection.ipynb` | `03-data-cleaning-pipeline/03-outlier-handling/01_univariate_detection.ipynb` |
+| `data-cleaning-pipeline/outlier-handling/multivariate-outlier-detection.ipynb` | `03-data-cleaning-pipeline/03-outlier-handling/02_multivariate_detection.ipynb` |
+| `data-visualization/iris-dataset.ipynb` | `02-data-visualization/01_iris.ipynb` |
+| `data-visualization/titanic-dataset.ipynb` | `02-data-visualization/02_titanic.ipynb` |
+| `data-visualization/general_guidlines.md` | `02-data-visualization/general_guidelines.md` |
 
-Already ported: `feature-engineering/numerical/01_scaling.ipynb`, `feature-engineering/numerical/02_power_transforms.ipynb`, `feature-engineering/numerical/03_discretization.ipynb`, `feature-engineering/categorical/01_encoding.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
+Already ported, in numbered folders: `01_scaling`, `02_power_transforms`, `03_discretization` and `01_encoding`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
 
 ---
 
@@ -177,7 +177,7 @@ Hygiene checklist:
 
 ## Phase 1: Math and statistics foundations
 
-Folder: `foundations/`
+Folder: `01-foundations/`
 
 - [ ] **`01_linear_algebra.ipynb`**: vectors, norms, projections, rank, eigendecomposition, SVD, positive definite matrices. *Build:* PCA from SVD; image compression.
 - [ ] **`02_calculus_and_autodiff.ipynb`**: gradients, Jacobians, Hessians, chain rule, matrix derivatives. *Build:* numerical gradient checker; tiny scalar autodiff.
@@ -191,7 +191,7 @@ Folder: `foundations/`
 
 ## Phase 2: Complete EDA and data preparation
 
-### Visualization (`data-visualization/`)
+### Visualization (`02-data-visualization/`)
 
 - [ ] **`03_regression_eda.ipynb`** (Ames Housing): target skew, scatter and hexbin, QQ plot, residuals, categorical vs numeric.
 - [ ] **`04_time_series_eda.ipynb`** (stock prices through `yfinance`): trend, seasonality, rolling statistics, autocorrelation.
@@ -199,39 +199,39 @@ Folder: `foundations/`
 - [ ] **`eda_checklist.md`**: schema, missingness, duplicates, target balance, leakage suspects.
 - [ ] Extend the plot guide with ECDF code, confusion matrix, ROC and PR curves, calibration, learning curves and residual plots.
 
-### Data quality (`data-cleaning-pipeline/data-quality/`)
+### Data quality (`03-data-cleaning-pipeline/01-data-quality/`)
 
 - [ ] **`01_types_and_validation.ipynb`**: type parsing, range and schema checks, unit mismatches.
 - [ ] **`02_duplicates_and_consistency.ipynb`**: exact and fuzzy duplicates, entity resolution, category cleanup.
 - [ ] **`03_label_noise.ipynb`**: effect of wrong labels, confident learning.
 
-### Missing data (`data-cleaning-pipeline/missing-data/`)
+### Missing data (`03-data-cleaning-pipeline/02-missing-data/`)
 
 - [ ] **`03_imputation_impact.ipynb`**: compare imputers by model score under MCAR, MAR and MNAR; missing indicators; native handling in boosted trees.
 - [ ] **`04_multiple_imputation.ipynb`**: several imputed datasets, Rubin's rules, uncertainty.
 
-### Outliers (`data-cleaning-pipeline/outlier-handling/`)
+### Outliers (`03-data-cleaning-pipeline/03-outlier-handling/`)
 
 - [ ] Extend multivariate outliers with your listed methods: k-NN distance, LOF, DBSCAN, One-Class SVM, Isolation Forest, PCA reconstruction error.
 - [ ] **`03_treatment.ipynb`**: remove, cap, transform, or use robust losses; outlier vs novelty detection.
 
-### Feature engineering (`feature-engineering/`)
+### Feature engineering (`04-feature-engineering/`)
 
-Existing scaling, transformation and discretization notebooks belong in `numerical/`; encoding, target encoding and hashing belong in `categorical/`.
+Existing scaling, transformation and discretization notebooks belong in `01-numerical/`; encoding, target encoding and hashing belong in `02-categorical/`.
 
-- [ ] **`numerical/04_optimal_binning.ipynb`**: Weight of Evidence, Information Value, pre-binning, constrained merging with dynamic programming, monotonic trends, held-out check. *Build:* optimal binning from scratch; compare with `optbinning`.
-- [ ] **`numerical/05_scaling_impact.ipynb`**: which models care about scaling and why.
-- [ ] **`construction/01_interactions_and_aggregations.ipynb`**: interactions, polynomials, ratios, aggregations, cyclical encoding.
-- [ ] **`construction/02_datetime.ipynb`**: calendar parts, lags, windows, time since event.
-- [ ] **`construction/03_text_basics.ipynb`**: tokenization, bag of words, TF-IDF, n-grams (pairs with hashing).
-- [ ] **`selection/01_selection_methods.ipynb`**: filter, wrapper and embedded methods, mutual information, permutation importance, stability.
-- [ ] **`pipelines/01_sklearn_pipelines.ipynb`**: `Pipeline`, `ColumnTransformer`, custom transformers, unseen categories.
+- [ ] **`01-numerical/04_optimal_binning.ipynb`**: Weight of Evidence, Information Value, pre-binning, constrained merging with dynamic programming, monotonic trends, held-out check. *Build:* optimal binning from scratch; compare with `optbinning`.
+- [ ] **`01-numerical/05_scaling_impact.ipynb`**: which models care about scaling and why.
+- [ ] **`03-construction/01_interactions_and_aggregations.ipynb`**: interactions, polynomials, ratios, aggregations, cyclical encoding.
+- [ ] **`03-construction/02_datetime.ipynb`**: calendar parts, lags, windows, time since event.
+- [ ] **`03-construction/03_text_basics.ipynb`**: tokenization, bag of words, TF-IDF, n-grams (pairs with hashing).
+- [ ] **`04-selection/01_selection_methods.ipynb`**: filter, wrapper and embedded methods, mutual information, permutation importance, stability.
+- [ ] **`05-pipelines/01_sklearn_pipelines.ipynb`**: `Pipeline`, `ColumnTransformer`, custom transformers, unseen categories.
 
 ---
 
 ## Phase 3: Evaluation and experiment design
 
-Folder: `evaluation/`. Highest priority after Phase 0.
+Folder: `05-evaluation/`. Highest priority after Phase 0.
 
 - [ ] **`01_data_splitting.ipynb`**: train, validation, test; stratified, grouped and time-based splits.
 - [ ] **`02_data_leakage.ipynb`**: target, preprocessing, temporal and group leakage, each shown with the inflated score.
@@ -247,7 +247,7 @@ Folder: `evaluation/`. Highest priority after Phase 0.
 
 ## Phase 4: Linear models and optimization
 
-Folder: `supervised/linear/`
+Folder: `06-supervised/01-linear/`
 
 - [ ] **`01_linear_regression.ipynb`**: normal equations, QR, gradient descent, assumptions, diagnostics, multicollinearity.
 - [ ] **`02_regularization.ipynb`**: ridge, lasso, elastic net, regularization paths, Bayesian view.
@@ -260,7 +260,7 @@ Folder: `supervised/linear/`
 
 ## Phase 5: Classical supervised learning
 
-Folder: `supervised/classical/`
+Folder: `06-supervised/02-classical/`
 
 - [ ] **`01_k_nearest_neighbors.ipynb`**: distance metrics, curse of dimensionality, KD-trees, approximate search.
 - [ ] **`02_naive_bayes.ipynb`**: Gaussian, multinomial, Bernoulli, smoothing.
@@ -273,7 +273,7 @@ Folder: `supervised/classical/`
 
 ## Phase 6: Trees and ensembles
 
-Folder: `supervised/ensembles/`
+Folder: `06-supervised/03-ensembles/`
 
 - [ ] **`01_decision_trees.ipynb`**: Gini, entropy, variance reduction, pruning. *Build:* a tree from scratch.
 - [ ] **`02_bagging_and_random_forest.ipynb`**: bootstrap, out-of-bag score, importance bias.
@@ -286,7 +286,7 @@ Folder: `supervised/ensembles/`
 
 ## Phase 7: Unsupervised learning
 
-Folder: `unsupervised/`
+Folder: `07-unsupervised/`
 
 - [ ] **`01_kmeans.ipynb`**: Lloyd's algorithm, k-means++, mini-batch, choosing k.
 - [ ] **`02_hierarchical_clustering.ipynb`**: linkages and dendrograms.
@@ -303,7 +303,7 @@ Folder: `unsupervised/`
 
 ## Phase 8: Applied problem types
 
-Folder: `applications/`
+Folder: `08-applications/`
 
 - [ ] **`01_imbalanced_learning.ipynb`** (card fraud): class weights, resampling, SMOTE inside folds, thresholds.
 - [ ] **`02_time_series_forecasting.ipynb`**: naive baselines, exponential smoothing, ARIMA, lag features with boosting, walk-forward validation.
@@ -318,7 +318,7 @@ Folder: `applications/`
 
 ## Phase 9: Interpretability, fairness and causality
 
-Folder: `responsible-ml/`
+Folder: `09-responsible-ml/`
 
 - [ ] **`01_global_interpretability.ipynb`**: coefficients, permutation importance, partial dependence.
 - [ ] **`02_local_interpretability.ipynb`**: SHAP, LIME, counterfactuals, and their limits.
@@ -331,7 +331,7 @@ Folder: `responsible-ml/`
 
 ## Phase 10: Neural network foundations
 
-Folder: `deep-learning/foundations/`
+Folder: `10-deep-learning/01-foundations/`
 
 - [ ] **`01_mlp_from_scratch.ipynb`**: forward pass and backpropagation in NumPy.
 - [ ] **`02_pytorch_basics.ipynb`**: tensors, autograd, modules, data loaders, training loop.
@@ -345,7 +345,7 @@ Folder: `deep-learning/foundations/`
 
 ## Phase 11: Deep learning architectures
 
-Folder: `deep-learning/architectures/`
+Folder: `10-deep-learning/02-architectures/`
 
 - [ ] **`01_cnn.ipynb`**: convolution, pooling, receptive fields (Fashion-MNIST).
 - [ ] **`02_modern_cnns.ipynb`**: residual connections, transfer learning (CIFAR-10).
@@ -362,7 +362,7 @@ Folder: `deep-learning/architectures/`
 
 ## Phase 12: Transformers and LLMs
 
-Folder: `deep-learning/transformers/`
+Folder: `10-deep-learning/03-transformers/`
 
 - [ ] **`01_attention.ipynb`**: scaled dot-product and multi-head attention from scratch.
 - [ ] **`02_transformer_from_scratch.ipynb`**: positional encoding, masking, a small language model.
@@ -379,7 +379,7 @@ Folder: `deep-learning/transformers/`
 
 ## Phase 13: Probabilistic ML and reinforcement learning
 
-Folders: `probabilistic/`, `reinforcement-learning/`
+Folders: `11-probabilistic/`, `12-reinforcement-learning/`
 
 - [ ] **`01_bayesian_regression.ipynb`**: posterior and predictive distributions.
 - [ ] **`02_approximate_inference.ipynb`**: MCMC, variational inference.
@@ -393,7 +393,7 @@ Folders: `probabilistic/`, `reinforcement-learning/`
 
 ## Phase 14: ML engineering
 
-Folder: `ml-engineering/`
+Folder: `13-ml-engineering/`
 
 - [ ] **`01_project_structure.md`**: moving notebook code into modules, configuration.
 - [ ] **`02_testing_code.ipynb`**: data tests, unit tests, behavioral tests.
@@ -408,7 +408,7 @@ Folder: `ml-engineering/`
 
 ## Capstone projects
 
-Folder: `projects/`. Each needs a problem statement, baseline, evaluation plan, error analysis and write-up.
+Folder: `14-projects/`. Each needs a problem statement, baseline, evaluation plan, error analysis and write-up.
 
 | Project | After phase | Skills tested |
 |---|---|---|
@@ -426,11 +426,11 @@ Folder: `projects/`. Each needs a problem statement, baseline, evaluation plan, 
 
 1. **Now:** Phase 0.
 2. **Next five notebooks:**
-   1. `evaluation/01_data_splitting.ipynb`
-   2. `evaluation/02_data_leakage.ipynb`
-   3. `evaluation/05_classification_metrics.ipynb`
-   4. `evaluation/03_cross_validation.ipynb`
-   5. `feature-engineering/pipelines/01_sklearn_pipelines.ipynb`
+   1. `05-evaluation/01_data_splitting.ipynb`
+   2. `05-evaluation/02_data_leakage.ipynb`
+   3. `05-evaluation/05_classification_metrics.ipynb`
+   4. `05-evaluation/03_cross_validation.ipynb`
+   5. `04-feature-engineering/05-pipelines/01_sklearn_pipelines.ipynb`
 3. **Core:** rest of Phases 2 and 3, then Phases 4 to 7. Study Phase 1 topics alongside, just before they are needed.
 4. **Applied:** Phases 8 and 9, with two capstones.
 5. **Deep learning:** Phases 10 to 12 in order.
