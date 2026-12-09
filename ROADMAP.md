@@ -101,7 +101,6 @@ ML-Notebooks/
 
 | Current path | Target path |
 |---|---|
-| `data-cleaning-pipeline/feature-transformation/feature-encoding.ipynb` | `feature-engineering/categorical/01_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `feature-engineering/categorical/02_target_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `feature-engineering/categorical/03_hashing.ipynb` |
 | `data-cleaning-pipeline/missing-data/missing-values-classification.ipynb` | `data-cleaning-pipeline/missing-data/01_mechanisms.ipynb` |
@@ -112,7 +111,7 @@ ML-Notebooks/
 | `data-visualization/titanic-dataset.ipynb` | `data-visualization/02_titanic.ipynb` |
 | `data-visualization/general_guidlines.md` | `data-visualization/general_guidelines.md` |
 
-Already ported: `feature-engineering/numerical/01_scaling.ipynb`, `feature-engineering/numerical/02_power_transforms.ipynb`, `feature-engineering/numerical/03_discretization.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
+Already ported: `feature-engineering/numerical/01_scaling.ipynb`, `feature-engineering/numerical/02_power_transforms.ipynb`, `feature-engineering/numerical/03_discretization.ipynb`, `feature-engineering/categorical/01_encoding.ipynb`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
 
 ---
 
@@ -157,8 +156,6 @@ Hygiene checklist:
 |---|---|---|
 | Discretization | K-Means cluster IDs are arbitrary, so `C_bin` is not ordered | Relabel clusters by sorted centroid |
 | Discretization | Z-score binning is listed but not shown | Add an example |
-| Encoding | Binary encoding column count uses an unspecified log | State base 2, and note that implementations starting at 1 need ⌈log₂(k+1)⌉ |
-| Encoding | `LabelEncoder` is applied to a feature | Note that it is meant for targets; use `OrdinalEncoder` for features |
 | Hashing | Says Ordinal encoding needs no fitting | It must learn the categories |
 | Hashing | Says hashing is the only bounded encoder | Target encoding also produces a fixed width |
 | Hashing | Says binary encoding preserves metric meaning | It does not; this contradicts the encoding notebook |
