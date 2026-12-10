@@ -95,7 +95,7 @@ ML-Notebooks/
 - **Notebooks and lessons:** `NN_topic_name.ipynb`: a two-digit number and underscores, for example `03_discretization.ipynb`.
 - **Numbering:** starts at `01` at each level and follows the reading order. Numbers are fixed by the layout above, so a folder keeps its number even while the folders before it do not exist yet.
 - **No repetition:** a file name does not repeat words from its folder (`04-feature-engineering/01-numerical/01_scaling.ipynb`). Keep the word when it is part of a method name, as in `target_encoding` or `linear_regression`. Notebook titles keep the full name.
-- **Reference files:** `README.md`, `ROADMAP.md`, guides and checklists are not numbered.
+- **Reference files:** `README.md`, `ROADMAP.md`, guides, checklists and `interview_questions.md` are not numbered.
 
 ### Renaming the existing files
 
@@ -137,6 +137,15 @@ Hygiene checklist:
 - [ ] Fit transforms on training data only.
 - [ ] Every written conclusion matches an output in the notebook.
 - [ ] Restart and run all passes before committing.
+
+### Questions file for each folder
+
+When every notebook in a folder is done, add `interview_questions.md` to that folder, for example `04-feature-engineering/01-numerical/interview_questions.md`.
+
+- **Questions:** 10 to 15 non-trivial ones that combine the folder's notebooks, such as "Your model uses ridge regression and a log-transformed target. What changes if you skip scaling, and what does a back-transformed prediction estimate?"
+- **Mix:** conceptual "why" questions, practical "what would you do" scenarios, and traps where the obvious answer is wrong.
+- **Answers:** short, inside a collapsed `<details>` block, so you can test yourself first.
+- **Not trivia:** skip definitions that a notebook already states in one line.
 
 ---
 
@@ -221,6 +230,7 @@ Existing scaling, transformation and discretization notebooks belong in `01-nume
 
 - [ ] **`01-numerical/04_optimal_binning.ipynb`**: Weight of Evidence, Information Value, pre-binning, constrained merging with dynamic programming, monotonic trends, held-out check. *Build:* optimal binning from scratch; compare with `optbinning`.
 - [ ] **`01-numerical/05_scaling_impact.ipynb`**: which models care about scaling and why.
+- [ ] **`01-numerical/interview_questions.md`**: once the numerical notebooks are done.
 - [ ] **`03-construction/01_interactions_and_aggregations.ipynb`**: interactions, polynomials, ratios, aggregations, cyclical encoding.
 - [ ] **`03-construction/02_datetime.ipynb`**: calendar parts, lags, windows, time since event.
 - [ ] **`03-construction/03_text_basics.ipynb`**: tokenization, bag of words, TF-IDF, n-grams (pairs with hashing).
