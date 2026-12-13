@@ -101,7 +101,6 @@ ML-Notebooks/
 
 | Current path | Target path |
 |---|---|
-| `data-cleaning-pipeline/feature-transformation/target-encoding.ipynb` | `04-feature-engineering/02-categorical/02_target_encoding.ipynb` |
 | `data-cleaning-pipeline/feature-transformation/feature-hashing.ipynb` | `04-feature-engineering/02-categorical/03_hashing.ipynb` |
 | `data-cleaning-pipeline/missing-data/missing-values-classification.ipynb` | `03-data-cleaning-pipeline/02-missing-data/01_mechanisms.ipynb` |
 | `data-cleaning-pipeline/missing-data/missing-values-imputation.ipynb` | `03-data-cleaning-pipeline/02-missing-data/02_imputation.ipynb` |
@@ -111,7 +110,7 @@ ML-Notebooks/
 | `data-visualization/titanic-dataset.ipynb` | `02-data-visualization/02_titanic.ipynb` |
 | `data-visualization/general_guidlines.md` | `02-data-visualization/general_guidelines.md` |
 
-Already ported, in numbered folders: `01_scaling`, `02_power_transforms`, `03_discretization` and `01_encoding`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
+Already ported, in numbered folders: `01_scaling`, `02_power_transforms`, `03_discretization`, `01_encoding` and `02_target_encoding`. `linear-algebra-plan.md` is temporary: delete it once the notebook is written.
 
 ---
 
@@ -168,8 +167,6 @@ When every notebook in a folder is done, add `interview_questions.md` to that fo
 | Hashing | Says Ordinal encoding needs no fitting | It must learn the categories |
 | Hashing | Says hashing is the only bounded encoder | Target encoding also produces a fixed width |
 | Hashing | Says binary encoding preserves metric meaning | It does not; this contradicts the encoding notebook |
-| Target encoding | Encoder is fit on all rows | Demonstrate leakage, then fix with out-of-fold encoding |
-| Target encoding | Weight of Evidence definition is wrong | It is the log ratio of P(category given y=1) to P(category given y=0) |
 | Missing data types | Implies Little's test always reads MNAR as MCAR | This holds here because columns are independent; repeat with correlated columns |
 | Imputation | IterativeImputer with one output is called MICE | Call it iterative imputation; add true multiple imputation |
 | Imputation | KNN runs on unscaled features | Scale first and compare |
